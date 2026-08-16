@@ -1,0 +1,6 @@
+po_id,supplier,material,po_quantity,unit_price
+PO001,ABC Ltd,Laptop,100,50000
+PO002,XYZ Ltd,Keyboard,200,1500
+PO003,PQR Ltd,Mouse,50,800
+PO004,LMN Ltd,Monitor,100,12000
+PO005,DEF Ltd,Printer,80,15000
